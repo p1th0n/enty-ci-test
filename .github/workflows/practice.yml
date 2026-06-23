@@ -1,1 +1,8 @@
-
+name: task_1
+on:[push]
+jobs:
+  run_server:
+    run-on:ubuntu-latest
+    steps:
+    -run:echo "im nothing"
+    
